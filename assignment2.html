@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile Card</title>
+
+    <style>
+        /* ID Selector */
+        #student-card {
+            width: 300px;
+            padding: 20px;
+            border: 2px solid #333;
+            margin: 50px auto;
+            background-color: #eaf2ff;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        /* Student Image */
+        .student-image {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid #1a237e;
+            margin-bottom: 15px;
+            object-fit: cover;
+        }
+
+        /* Student Name */
+        .student-name {
+            color: #1a237e;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        /* Student Information */
+        .student-info {
+            font-size: 16px;
+            color: #333;
+            margin: 10px;
+        }
+
+        /* Button */
+        .button {
+            background-color: #1a237e;
+            color: white;
+            padding: 10px 20px;
+            border: 2px solid #1a237e;
+            margin: 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .button:hover {
+            background-color: #3949ab;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="student-card">
+
+        <img
+            src="https://i.pinimg.com/736x/21/07/e4/2107e4de99be796b8212f3bab857a156.jpg"
+            alt="Student Profile Image"
+            class="student-image"
+        >
+
+        <h2 class="student-name">Rahul Kumar</h2>
+
+        <p class="student-info">Roll No: MCA102</p>
+        <p class="student-info">Course: MCA</p>
+        <p class="student-info">College: ABC University</p>
+
+        <button class="button">View Profile</button>
+
+    </div>
+
+</body>
+</html>
